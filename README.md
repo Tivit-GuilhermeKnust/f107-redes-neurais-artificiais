@@ -49,7 +49,7 @@ O `requirements.txt` aponta o índice de wheels CUDA do PyTorch. Se o `pip` inst
 | `modelos/` | Os seis checkpoints `.pt` |
 | `resultados/` | Históricos, métricas de teste, previsões, figuras e `resumo.json` |
 | `data/divisao.csv` | Divisão estratificada 70/15/15, semente 42 |
-| `artigo/` | PDF do artigo, para envio no AVA |
+| `artigo/` | Artigo em Word e o PDF para envio no AVA |
 
 ## Execução
 
@@ -71,7 +71,7 @@ Avaliação sem novo treinamento, a partir dos modelos salvos:
 .\.venv\Scripts\python.exe -m src.pipeline --so-avaliar
 ```
 
-Os notebooks estão em `notebooks/`. O de resultados só lê os arquivos já salvos. O artigo para o AVA está em `artigo/classificacao_residuos_trashnet.pdf`.
+Os notebooks estão em `notebooks/`. O de resultados só lê os arquivos já salvos. O artigo está em `artigo/classificacao_residuos_trashnet.docx`; o PDF para o AVA é o mesmo arquivo exportado.
 
 ## Protocolo resumido
 
