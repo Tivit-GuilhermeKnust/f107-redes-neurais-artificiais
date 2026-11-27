@@ -1,0 +1,52 @@
+{
+  "n_imagens": 2527,
+  "por_classe": {
+    "glass": 501,
+    "paper": 594,
+    "cardboard": 403,
+    "plastic": 482,
+    "metal": 410,
+    "trash": 137
+  },
+  "dimensoes": [
+    {
+      "largura": 512,
+      "altura": 384,
+      "n": 2527
+    }
+  ],
+  "modos": {
+    "RGB": 2527
+  },
+  "problemas": [],
+  "contagens_divisao": {
+    "treino": {
+      "glass": 350,
+      "paper": 416,
+      "cardboard": 282,
+      "plastic": 337,
+      "metal": 287,
+      "trash": 96
+    },
+    "validacao": {
+      "glass": 75,
+      "paper": 89,
+      "cardboard": 61,
+      "plastic": 72,
+      "metal": 61,
+      "trash": 21
+    },
+    "teste": {
+      "glass": 76,
+      "paper": 89,
+      "cardboard": 60,
+      "plastic": 73,
+      "metal": 62,
+      "trash": 20
+    }
+  },
+  "normalizacao": "pixels RGB convertidos e divididos por 255, sem média nem desvio",
+  "interpolacao": "bilinear, a partir da imagem de referência de cada arquivo",
+  "aumento_de_dados": "não utilizado nos experimentos controlados",
+  "divisao": "70/15/15 estratificada, semente 42, arquivo data/divisao.csv"
+}
