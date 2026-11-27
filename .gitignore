@@ -2,10 +2,6 @@
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-artigo/_preview/
 data/dataset-resized/
 data/dataset-resized.zip
 data/cache/
-data/yolo_cls/
-resultados/yolo/
-modelos/yolo/

@@ -49,7 +49,7 @@ O `requirements.txt` aponta o índice de wheels CUDA do PyTorch. Se o `pip` inst
 | `modelos/` | Os seis checkpoints `.pt` |
 | `resultados/` | Históricos, métricas de teste, previsões, figuras e `resumo.json` |
 | `data/divisao.csv` | Divisão estratificada 70/15/15, semente 42 |
-| `artigo/` | PDF do artigo e o script que o gera |
+| `artigo/` | PDF do artigo, para envio no AVA |
 
 ## Execução
 
@@ -71,19 +71,7 @@ Avaliação sem novo treinamento, a partir dos modelos salvos:
 .\.venv\Scripts\python.exe -m src.pipeline --so-avaliar
 ```
 
-Notebooks:
-
-```powershell
-.\.venv\Scripts\python.exe montar_notebooks.py
-.\.venv\Scripts\python.exe -m jupyter nbconvert --to notebook --execute --inplace notebooks/01_analise_exploratoria.ipynb
-.\.venv\Scripts\python.exe -m jupyter nbconvert --to notebook --execute --inplace notebooks/02_resultados.ipynb
-```
-
-Artigo em PDF (no máximo 10 páginas). Antes de enviar no AVA, preencha `AUTORES` e `GITHUB` em `artigo/gerar_artigo.py` e rode:
-
-```powershell
-.\.venv\Scripts\python.exe artigo\gerar_artigo.py
-```
+Os notebooks estão em `notebooks/`. O de resultados só lê os arquivos já salvos. O artigo para o AVA está em `artigo/classificacao_residuos_trashnet.pdf`.
 
 ## Protocolo resumido
 
